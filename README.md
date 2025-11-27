@@ -38,7 +38,7 @@ scikit-learn
 ---
 
 ### Team Members
-Azwaad Labiba Mohiuddin
+Azwaad Labiba Mohiuddin,
 Thirumala Maheswara Reddy Yenumula
 
 
